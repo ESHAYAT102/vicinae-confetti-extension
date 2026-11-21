@@ -55,7 +55,7 @@ Hyprland example: `bind = SUPER ALT, SPACE, exec, ~/.local/share/vicinae/extensi
 |---|---|
 | `package.json` | The Vicinae extension manifest: one no-view command, "Confetti". |
 | `confetti.js` | The command. It pokes the running overlay through a FIFO in `$XDG_RUNTIME_DIR` (`vicinae-confetti-<uid>`) to fire another burst, or starts `confetti.py` if none is running. |
-| `confetti.py` | The overlay: one transparent GTK3 layer-shell window per monitor with a cairo particle animation. It stays resident for a few seconds and listens on the FIFO. |
+| `confetti.py` | The overlay: one transparent GTK3 layer-shell window per monitor with a cairo particle animation. It stays running in the background and listens on the FIFO for the next burst. |
 | `assets/icon.png` | The command icon. |
 
 ## License
