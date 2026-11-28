@@ -3,13 +3,13 @@
 #
 #   ./install.sh               install (or update) from this checkout
 #   ./install.sh --uninstall   remove it
-#   curl -fsSL https://gitlab.eshayat.com/eshayat/vicinae-confetti-extension/-/raw/main/install.sh | bash
+#   curl -fsSL https://get.eshayat.com/vicinae-confetti-extension/install.sh | bash
 #
 # The extension is plain files (no build step): package.json, confetti.js, confetti.py and assets/icon.png,
 # copied into Vicinae's extensions folder.
 set -euo pipefail
 
-BASE_URL="${CONFETTI_BASE_URL:-https://gitlab.eshayat.com/eshayat/vicinae-confetti-extension/-/raw/main}"
+BASE_URL="${CONFETTI_BASE_URL:-https://get.eshayat.com/vicinae-confetti-extension}"
 DEST="${XDG_DATA_HOME:-$HOME/.local/share}/vicinae/extensions/confetti"
 FILES=(package.json confetti.js confetti.py assets/icon.png)
 

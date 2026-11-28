@@ -16,13 +16,13 @@ Raycast-style confetti for Linux. A Vicinae command that fires confetti across *
 ## Install
 
 ```bash
-curl -fsSL https://gitlab.eshayat.com/eshayat/vicinae-confetti-extension/-/raw/main/install.sh | bash
+curl -fsSL https://get.eshayat.com/vicinae-confetti-extension/install.sh | bash
 ```
 
 Or from a checkout:
 
 ```bash
-git clone https://gitlab.eshayat.com/eshayat/vicinae-confetti-extension.git
+git clone https://get.eshayat.com/vicinae-confetti-extension.git
 cd vicinae-confetti-extension
 ./install.sh
 ```
